@@ -1,0 +1,7 @@
+# Vaqtinchalik va tizim fayllari
+.DS_Store
+Thumbs.db
+*.log
+
+# Agar baza sozlamalari alohida faylda bo'lsa (ixtiyoriy)
+config/local.php

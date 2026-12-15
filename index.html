@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online test.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="logo">Online test<span>.</span></a>
+
+      <nav class="nav">
+        <a href="#tests" class="active">Testlar</a>
+        <a href="#results">Natijalarim</a>
+        <a href="#guide">Yo‘riqnoma</a>
+      </nav>
+
+      <div class="topbar-right">
+        <a href="#help" class="help-text">Yordam markazi</a>
+        <button type="button" class="btn-soft">Shaxsiy kabinet</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-section" id="dashboardView">
+    <section class="hero-grid">
+      <div class="hero-card">
+        <span class="eyebrow">SIZNING O‘QUV MAYDONINGIZ</span>
+        <h1>Katta maqsadlar kichik qadamlardan boshlanadi.</h1>
+        <p>Fan tanlang, bilimingizni sinang va o‘sishingizni kuzatib boring.</p>
+
+        <div class="stats">
+          <div><strong>12</strong> <span>topshirilgan test</span></div>
+          <div><strong>84%</strong> <span>o‘rtacha natija</span></div>
+          <div><strong>6 soat</strong> <span>jami tayyorgarlik</span></div>
+        </div>
+      </div>
+
+      <aside class="goal-card">
+        <span class="goal-tag">HAFTALIK MAQSAD</span>
+        <h2>Har kuni bir qadam oldinga.</h2>
+        <p>Bu hafta 5 ta testdan 3 tasini yakunladingiz.</p>
+
+        <div class="goal-meta">
+          <span>3 / 5 ta test</span>
+          <span>60%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 60%;"></div>
+        </div>
+        <small>Yana 2 ta test — maqsadga yetasiz.</small>
+      </aside>
+    </section>
+
+    <section id="tests">
+      <div class="section-head">
+        <div>
+          <h2>O‘zingizga mos testni tanlang</h2>
+          <p>Bilimingizni mustahkamlash uchun yangi imkoniyat.</p>
+        </div>
+        <input type="search" class="search-box" placeholder="Fan yoki test nomini qidiring...">
+      </div>
+
+      <div class="filter-row">
+        <div class="filters">
+          <button type="button" class="chip active">Barcha fanlar</button>
+          <button type="button" class="chip">Matematika</button>
+          <button type="button" class="chip">Fizika</button>
+          <button type="button" class="chip">Ona tili</button>
+          <button type="button" class="chip">Ingliz tili</button>
+        </div>
+        <span class="sort-text">Saralash: <strong>Tavsiya etilgan</strong></span>
+      </div>
+
+      <div class="cards-grid">
+        <article class="test-card">
+          <div class="card-top">
+            <div class="badge">x²</div>
+            <span class="level">O‘rta daraja</span>
+          </div>
+          <h3>Matematika</h3>
+          <p class="topic">Algebra va geometriya</p>
+          <p class="desc">Mantiqiy fikrlash va hisoblash ko‘nikmalaringizni sinab ko‘ring.</p>
+          <div class="meta">10 ta savol · 15 daqiqa</div>
+          <button type="button" class="btn-primary full">Testni boshlash →</button>
+        </article>
+
+        <article class="test-card">
+          <div class="card-top">
+            <div class="badge">Fiz</div>
+            <span class="level">O‘rta daraja</span>
+          </div>
+          <h3>Fizika</h3>
+          <p class="topic">Mexanika va elektr</p>
+          <p class="desc">Tabiat qonunlarini qanchalik yaxshi bilishingizni tekshiring.</p>
+          <div class="meta">10 ta savol · 15 daqiqa</div>
+          <button type="button" class="btn-primary full">Testni boshlash →</button>
+        </article>
+
+        <article class="test-card">
+          <div class="card-top">
+            <div class="badge">Aa</div>
+            <span class="level">Boshlang‘ich</span>
+          </div>
+          <h3>Ona tili</h3>
+          <p class="topic">Grammatika va imlo</p>
+          <p class="desc">Savodxonlik va til qoidalari bo‘yicha bilimingizni mustahkamlang.</p>
+          <div class="meta">10 ta savol · 15 daqiqa</div>
+          <button type="button" class="btn-primary full">Testni boshlash →</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="results">
+      <div class="section-head">
+        <h2>So‘nggi natijalaringiz</h2>
+        <a href="#" class="link-green">Barcha natijalar →</a>
+      </div>
+
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>TEST NOMI</th>
+              <th>SANA</th>
+              <th>TO‘G‘RI JAVOBLAR</th>
+              <th>NATIJA</th>
+              <th>TAHLIL</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Matematika · Algebra</strong></td>
+              <td>23.11.2026</td>
+              <td>9 / 10</td>
+              <td><span class="score-pill">90%</span></td>
+              <td><a href="#" class="link-green">Ko‘rish →</a></td>
+            </tr>
+            <tr>
+              <td><strong>Ingliz tili · Grammar</strong></td>
+              <td>21.11.2026</td>
+              <td>8 / 10</td>
+              <td><span class="score-pill">80%</span></td>
+              <td><a href="#" class="link-green">Ko‘rish →</a></td>
+            </tr>
+            <tr>
+              <td><strong>Fizika · Mexanika</strong></td>
+              <td>19.11.2026</td>
+              <td>8 / 10</td>
+              <td><span class="score-pill">80%</span></td>
+              <td><a href="#" class="link-green">Ko‘rish →</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <main class="container main-section" id="examView">
+    <div class="exam-top">
+      <div>
+        <p class="breadcrumb">Testlar / Matematika</p>
+        <h1>Matematika</h1>
+        <p class="sub-muted">Algebra va geometriya · 10 ta savol · 15 daqiqa</p>
+      </div>
+
+      <div class="exam-progress">
+        <div class="exam-progress-top">
+          <span>Sizning natijangiz sari</span>
+          <strong>2 / 10 ta javob</strong>
+        </div>
+        <div class="progress-bar light">
+          <div class="progress-fill green" style="width: 20%;"></div>
+        </div>
+        <small>8 ta savol qoldi</small>
+      </div>
+    </div>
+
+    <div class="mobile-timer">
+      <div>
+        <small>QOLGAN VAQT</small>
+        <p>15 daqiqadan</p>
+      </div>
+      <strong>32:18</strong>
+    </div>
+
+    <div class="exam-grid">
+      <div class="question-card">
+        <div class="question-head">
+          <span class="q-pill">1 / 10-savol</span>
+          <button type="button" class="flag-btn">Keyin ko‘rish uchun belgilash</button>
+        </div>
+
+        <h2>Tenglamani yeching:</h2>
+        <div class="expression">3x + 7 = 22</div>
+        <p class="hint">Bitta to‘g‘ri javobni tanlang.</p>
+
+        <div class="options">
+          <button type="button" class="option">
+            <span><span class="letter">A</span> x = 3</span>
+          </button>
+          <button type="button" class="option selected">
+            <span><span class="letter">B</span> x = 5</span>
+            <span class="selected-tag">Tanlangan</span>
+          </button>
+          <button type="button" class="option">
+            <span><span class="letter">C</span> x = 7</span>
+          </button>
+          <button type="button" class="option">
+            <span><span class="letter">D</span> x = 9</span>
+          </button>
+        </div>
+
+        <div class="question-foot">
+          <button type="button" class="btn-outline">← Oldingi savol</button>
+          <span class="save-note">Javob avtomatik saqlandi</span>
+          <button type="button" class="btn-primary">Keyingi savol →</button>
+        </div>
+      </div>
+
+      <aside class="exam-sidebar">
+        <div class="timer-card">
+          <small>QOLGAN VAQT</small>
+          <div class="timer-row">
+            <strong>32:18</strong>
+            <span>15 daqiqadan</span>
+          </div>
+        </div>
+
+        <div class="nav-card">
+          <h3>Savollar</h3>
+          <p class="sub-muted">Savol raqamini tanlab o‘tishingiz mumkin.</p>
+
+          <div class="q-grid">
+            <button type="button" class="q-cell current">1</button>
+            <button type="button" class="q-cell answered">2</button>
+            <button type="button" class="q-cell">3</button>
+            <button type="button" class="q-cell flagged">4</button>
+            <button type="button" class="q-cell">5</button>
+            <button type="button" class="q-cell">6</button>
+            <button type="button" class="q-cell">7</button>
+            <button type="button" class="q-cell">8</button>
+            <button type="button" class="q-cell">9</button>
+            <button type="button" class="q-cell">10</button>
+          </div>
+
+          <div class="legend">
+            <div><span class="green-txt">2 ta javob berilgan</span> · <span>8 ta javobsiz</span></div>
+            <div class="amber-txt">1 ta keyin ko‘rish uchun belgilangan</div>
+          </div>
+
+          <button type="button" class="btn-primary full">Testni yakunlash</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="container footer">
+    <span><strong>sinov.</strong> — Bilim sari ishonchli qadam.</span>
+    <div class="footer-links">
+      <a href="#help">Yordam markazi</a>
+      <a href="#terms">Foydalanish shartlari</a>
+      <a href="#privacy">Maxfiylik siyosati</a>
+    </div>
+  </footer>
+
+</body>
+</html>
