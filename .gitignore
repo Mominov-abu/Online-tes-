@@ -5,3 +5,9 @@ Thumbs.db
 
 # Agar baza sozlamalari alohida faylda bo'lsa (ixtiyoriy)
 config/local.php
+
+
+
+# git add .
+# git commit -m "O'zgarish tavsifi"
+# git push
